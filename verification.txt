@@ -1,0 +1,5 @@
+'MO424726.partialRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO424726.totalNeedsUnbounded' depends on axioms: [propext, Classical.choice]
+'MO424726.rectangleObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO424726.totalOfUnbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO424726.supportBound' depends on axioms: [propext, Classical.choice, Quot.sound]
