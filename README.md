@@ -12,7 +12,11 @@ The final edit asks for a surjection from a subset of Baire space onto the first
 * `totalNeedsUnbounded` and `totalOfUnbounded` relate total ranks to unbounded families.
 * `rectangleObstruction` and `supportBound` prove the comparison argument in the intermediate universe from explicit hypotheses in `SupportData`.
 
-These are Lean results in the ordinary classical environment. The symmetric extensions, their satisfaction of ZF, preservation arguments and the interpretation of the forcing interface are mathematical arguments in Sections 2–4. The file does not certify independence. In particular, proving existence with choice alone would not answer the edited question.
+* `Product.localName` derives locality of regular digit decisions by moving columns away from a finite support. The index set of the copies in each row is reindexed by the integers.
+* `Product.genericSurjection` proves density for each prescribed value. `Product.noCollapse` rules out a functional decision table hitting every ground index from a smaller domain in bounded rows. `Product.niceNameBound` counts potential names there.
+* `Product.orbitFailure` proves that any table of pairs of symmetric real names indexed by more than continuum many indices has two ordered levels admitting translated names with dense violations of eventual strict domination below a common condition. `Product.collapseOrbitFailure` specializes this to the displayed collapse product.
+
+These are Lean results in the ordinary classical environment. The construction of the symmetric extensions, their satisfaction of ZF, transfer of the cardinal estimates into those models and extraction of the table from an internal ranking are mathematical arguments in Sections 2–4. The file does not certify independence. In particular, proving existence with choice alone would not answer the edited question.
 
 ## Reproduction
 
